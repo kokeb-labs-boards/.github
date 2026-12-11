@@ -3,7 +3,7 @@
   <img src="https://raw.githubusercontent.com/kokeb-labs/.github/main/brand/mark/mark.svg" alt="" width="96" height="96">
 </picture>
 
-# Kokeb Labs Open Boards
+# Kokeb Labs Boards
 
 Open development boards built around the [Kokeb Labs drivers](https://github.com/kokeb-labs-drivers): each board is
 designed in KiCad, documented from its requirements down to its test results, and shipped with the driver and example
@@ -18,9 +18,9 @@ firmware that runs it. Use one as a bench kit, as a reference design, or as the 
 
 | Repository | What it is |
 | --- | --- |
-| [`board-bmp581-breakout`](https://github.com/kokeb-labs-open-boards/board-bmp581-breakout) | The first board: a breakout for the BMP581 pressure sensor and its driver. Concept stage |
-| [`kokeb-libs`](https://github.com/kokeb-labs-open-boards/kokeb-libs) | KiCad symbols, footprints and 3D models, each with a review status and a datasheet reference |
-| [`kokeb-blocks`](https://github.com/kokeb-labs-open-boards/kokeb-blocks) | Reusable circuit blocks (power, interfaces, sensor front ends) that boards are assembled from |
+| [`board-bmp581-breakout`](https://github.com/kokeb-labs-boards/board-bmp581-breakout) | The first board: a breakout for the BMP581 pressure sensor and its driver. Concept stage |
+| [`kokeb-libs`](https://github.com/kokeb-labs-boards/kokeb-libs) | KiCad symbols, footprints and 3D models, each with a review status and a datasheet reference |
+| [`kokeb-blocks`](https://github.com/kokeb-labs-boards/kokeb-blocks) | Reusable circuit blocks (power, interfaces, sensor front ends) that boards are assembled from |
 | [`board-template`](https://github.com/kokeb-labs/board-template) | Start a new board: record, trace, checks, CI |
 
 ## What every board meets
@@ -45,7 +45,7 @@ drivers, boards and releases fit together is described at [Kokeb Labs](https://g
 holds the [board template](https://github.com/kokeb-labs/board-template), the CI and the engineering standard. The
 chip drivers are at [Kokeb Labs Drivers](https://github.com/kokeb-labs-drivers).
 
-Questions and ideas go to [Discussions](https://github.com/orgs/kokeb-labs-open-boards/discussions). Report
+Questions and ideas go to [Discussions](https://github.com/orgs/kokeb-labs-boards/discussions). Report
 vulnerabilities privately as the
-[security policy](https://github.com/kokeb-labs-open-boards/.github/blob/main/SECURITY.md) describes, never in a
+[security policy](https://github.com/kokeb-labs-boards/.github/blob/main/SECURITY.md) describes, never in a
 public issue.

@@ -25,7 +25,7 @@ needed.
 
 In scope:
 
-- The designs in `kokeb-labs-open-boards`: for example a board that exposes a debug or programming interface that
+- The designs in `kokeb-labs-boards`: for example a board that exposes a debug or programming interface that
   lets an attacker change firmware or read secrets in a way the documentation says it prevents, a circuit that can
   leave an output energised or unsafe on a fault, or firmware examples with a memory-safety flaw.
 - The GitHub Actions workflows in every repository, for example a secret exposed to a pull request from a fork, or

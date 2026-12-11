@@ -1,7 +1,7 @@
 # AGENTS.md
 
-`kokeb-labs-open-boards/.github` holds the organization profile and the community files, issue forms, discussion
-forms and pull request template that every repository in `kokeb-labs-open-boards` inherits.
+`kokeb-labs-boards/.github` holds the organization profile and the community files, issue forms, discussion
+forms and pull request template that every repository in `kokeb-labs-boards` inherits.
 
 Agents working here or in any board repository follow the Kokeb Labs
 [agent rules](https://github.com/kokeb-labs/.github/blob/main/standards/agents.md). Read them first.
