@@ -1,6 +1,6 @@
-# Contributing to Kokeb Labs Open Boards
+# Contributing to Kokeb Labs Boards
 
-This applies to every repository in the `kokeb-labs-open-boards` organization unless the repository has its own
+This applies to every repository in the `kokeb-labs-boards` organization unless the repository has its own
 `CONTRIBUTING.md`. The full rules are in the Kokeb Labs
 [engineering standard](https://github.com/kokeb-labs/.github/blob/main/standards/README.md) and in the
 [handbook](https://kokeb-labs.github.io/handbook/). This page is the short version for a first pull request. Where
@@ -12,8 +12,8 @@ they differ, the standard wins.
 - New board? Open a **Board request** first, then start from
   [`board-template`](https://github.com/kokeb-labs/board-template) and run `python3 tools/setup.py`; it produces a
   board repository with its record, its trace and its CI.
-- New part or circuit block? Parts go to [`kokeb-libs`](https://github.com/kokeb-labs-open-boards/kokeb-libs) and
-  blocks to [`kokeb-blocks`](https://github.com/kokeb-labs-open-boards/kokeb-blocks), each through its review.
+- New part or circuit block? Parts go to [`kokeb-libs`](https://github.com/kokeb-labs-boards/kokeb-libs) and
+  blocks to [`kokeb-blocks`](https://github.com/kokeb-labs-boards/kokeb-blocks), each through its review.
 
 ## Branches and pull requests
 

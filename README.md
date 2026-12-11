@@ -1,10 +1,10 @@
-# kokeb-labs-open-boards/.github
+# kokeb-labs-boards/.github
 
-The front door of the Kokeb Labs Open Boards organization.
+The front door of the Kokeb Labs Boards organization.
 
 | Path | What it is |
 | --- | --- |
-| [`profile/README.md`](profile/README.md) | The page shown at <https://github.com/kokeb-labs-open-boards> |
+| [`profile/README.md`](profile/README.md) | The page shown at <https://github.com/kokeb-labs-boards> |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md), [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md), [`SECURITY.md`](SECURITY.md), [`SUPPORT.md`](SUPPORT.md), [`GOVERNANCE.md`](GOVERNANCE.md) | Community files. GitHub shows them in every repository that has none of its own |
 | [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE), [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md) | Default issue forms and PR template for every repository |
 | [`.github/DISCUSSION_TEMPLATE/`](.github/DISCUSSION_TEMPLATE) | Forms for the discussion categories |
