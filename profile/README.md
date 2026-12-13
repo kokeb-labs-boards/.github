@@ -1,51 +1,57 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kokeb-labs/.github/main/brand/mark/mark-dark.svg">
-  <img src="https://raw.githubusercontent.com/kokeb-labs/.github/main/brand/mark/mark.svg" alt="" width="96" height="96">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kokeb-labs/.github/main/brand/profile/banner-kokeb-labs-boards.dark.svg">
+  <img src="https://raw.githubusercontent.com/kokeb-labs/.github/main/brand/profile/banner-kokeb-labs-boards.svg"
+    width="100%" alt="Kokeb Labs Boards: open development boards, documented from need to test.">
 </picture>
 
-# Kokeb Labs Boards
+<p align="center">
+  <a href="https://github.com/kokeb-labs">Kokeb Labs</a> ·
+  <a href="https://github.com/kokeb-labs-platform">Platform</a> ·
+  <a href="https://github.com/kokeb-labs-drivers">Drivers</a> ·
+  <b>Boards</b> ·
+  <a href="https://github.com/kokeb-labs-hil">HIL</a> ·
+  <a href="https://github.com/kokeb-labs-robotics">Robotics</a>
+</p>
 
-Open development boards built around the [Kokeb Labs drivers](https://github.com/kokeb-labs-drivers): each board is
-designed in KiCad, documented from its requirements down to its test results, and shipped with the driver and example
-firmware that runs it. Use one as a bench kit, as a reference design, or as the starting point for your own product.
+## Hello from Boards
 
-*Kokeb (ኮከብ) means "star" in Amharic.*
-
-> **Early days.** The organisation, the template and the first board are being set up. Nothing here has been
-> manufactured or verified on hardware yet; each board's `board.yml` says where it stands.
-
-## Repositories
-
-| Repository | What it is |
-| --- | --- |
-| [`board-bmp581-breakout`](https://github.com/kokeb-labs-boards/board-bmp581-breakout) | The first board: a breakout for the BMP581 pressure sensor and its driver. Concept stage |
-| [`kokeb-libs`](https://github.com/kokeb-labs-boards/kokeb-libs) | KiCad symbols, footprints and 3D models, each with a review status and a datasheet reference |
-| [`kokeb-blocks`](https://github.com/kokeb-labs-boards/kokeb-blocks) | Reusable circuit blocks (power, interfaces, sensor front ends) that boards are assembled from |
-| [`board-template`](https://github.com/kokeb-labs/board-template) | Start a new board: record, trace, checks, CI |
-
-## What every board meets
+Open development boards built around the Kokeb Labs drivers. Each board is designed in KiCad, to be documented
+from what it needs to do down to its test results and shipped with the driver and example firmware that run it. Once
+released, use one as a bench kit, as a reference design, or as the start of your own product.
 
 | | |
 | --- | --- |
-| **Traced** | Needs, requirements, risks and verifications linked by version; the check runs in CI |
-| **Built on the drivers** | Pins, supply ranges and reference circuits follow the driver's `hardware.yml` and the datasheet revision it names |
-| **Honest about status** | `board.yml` states the status, the revision and the intended use; nothing is called verified without evidence |
-| **Reviewed** | A person who did not draw it signs off the schematic and the layout |
-| **Open** | Public repositories; software and documentation MIT; the hardware licence is decided before the first release |
+| [**board-bmp581-breakout**](https://github.com/kokeb-labs-boards/board-bmp581-breakout) | Our first open board: a breakout for the BMP581 pressure sensor (concept stage) |
+| [**board-template**](https://github.com/kokeb-labs/board-template) | Start a board of your own, with its records and checks ready |
 
-These boards are evaluation and development kits for people who build their own products. They are not medical
-devices and are not intended for diagnostic, therapeutic or patient-connected use. A release carries an
-[evidence pack](https://github.com/kokeb-labs/board-template/blob/main/docs/evidence-pack.md) that an integrator can
-use in their own design file; it supports their process and does not replace it.
+> **Early days.** No board has been manufactured or verified on hardware yet, and more are in design. Our boards are
+> development kits for people who build products. They are not medical devices.
 
-## Beyond the boards
+## The ecosystem
 
-This organization holds the boards and the parts they are built from, and nothing else. How needs, requirements,
-drivers, boards and releases fit together is described at [Kokeb Labs](https://github.com/kokeb-labs), which also
-holds the [board template](https://github.com/kokeb-labs/board-template), the CI and the engineering standard. The
-chip drivers are at [Kokeb Labs Drivers](https://github.com/kokeb-labs-drivers).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kokeb-labs/.github/main/brand/profile/map-kokeb-labs-boards.dark.svg">
+  <img src="https://raw.githubusercontent.com/kokeb-labs/.github/main/brand/profile/map-kokeb-labs-boards.svg"
+    width="100%"
+    alt="Map of the Kokeb Labs ecosystem: Kokeb Labs at the centre with its standards and shared tools,
+    surrounded by Platform, Drivers, Boards, HIL and Robotics. You are here: Boards.">
+</picture>
 
-Questions and ideas go to [Discussions](https://github.com/orgs/kokeb-labs-boards/discussions). Report
-vulnerabilities privately as the
-[security policy](https://github.com/kokeb-labs-boards/.github/blob/main/SECURITY.md) describes, never in a
-public issue.
+## Travel the ecosystem
+
+| Organization | Come here to |
+| --- | --- |
+| [**Kokeb Labs**](https://github.com/kokeb-labs) | Meet us, read how we build, and start a project from our templates and tools |
+| [**Platform**](https://github.com/kokeb-labs-platform) | See the software our devices run on and the cloud that looks after them |
+| [**Drivers**](https://github.com/kokeb-labs-drivers) | Talk to a chip: open C++ drivers written to run on any microcontroller |
+| [**Boards**](https://github.com/kokeb-labs-boards) · *you are here* | Build on open hardware: development boards you can study, use and adapt |
+| [**HIL**](https://github.com/kokeb-labs-hil) | See how we test on real hardware, with benches people and agents share safely |
+| [**Robotics**](https://github.com/kokeb-labs-robotics) | Meet our tools to design, simulate and drive robots |
+
+Questions and ideas are welcome in [Discussions](https://github.com/orgs/kokeb-labs-boards/discussions).
+To help, read the [contributing guide](https://github.com/kokeb-labs-boards/.github/blob/main/CONTRIBUTING.md).
+
+---
+
+<sub>Kokeb (ኮከብ) means "star" in Amharic. Report security problems privately, as the
+[security policy](https://github.com/kokeb-labs-boards/.github/blob/main/SECURITY.md) says, never in a public issue.</sub>
