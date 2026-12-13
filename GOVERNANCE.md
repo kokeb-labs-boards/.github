@@ -37,4 +37,5 @@ required" to "one approving review from a code owner"
 ## Contributions and licence
 
 Contributions are accepted under the repository's licence (MIT) with a Developer Certificate of Origin sign-off on
-every commit; see [CONTRIBUTING.md](CONTRIBUTING.md#sign-off-dco). There is no contributor licence agreement.
+every commit from outside contributors; see [CONTRIBUTING.md](CONTRIBUTING.md#sign-off-dco). There is no
+contributor licence agreement.

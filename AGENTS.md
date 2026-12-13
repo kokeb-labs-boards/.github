@@ -27,4 +27,4 @@ Agents working here or in any board repository follow the Kokeb Labs
 
 - Markdown: markdownlint with line length 120 (tables and code blocks exempt).
 - YAML: yamllint on `.github/`.
-- Commits are signed off (`git commit -s`).
+- Commits from outside the organization are signed off (`git commit -s`); members need no sign-off.

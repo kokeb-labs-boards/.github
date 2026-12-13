@@ -33,11 +33,12 @@ they differ, the standard wins.
 
 ## Sign-off (DCO)
 
-Every commit carries a `Signed-off-by:` line certifying the
-[Developer Certificate of Origin](https://developercertificate.org/): that you wrote the change or have the right to
-submit it under the repository's licence. Add it with `git commit -s`. The name and email must match the commit
+If you contribute from outside the Kokeb Labs organisation, every commit carries a `Signed-off-by:` line certifying
+the [Developer Certificate of Origin](https://developercertificate.org/): that you wrote the change or have the right
+to submit it under the repository's licence. Add it with `git commit -s`. The name and email must match the commit
 author. CI checks it; a pull request with an unsigned commit can't merge. Edits made in the GitHub web editor are
-signed off automatically.
+signed off automatically. Owners and members of the organisation need no sign-off on their own commits; a commit by
+anyone else in their pull request still needs one.
 
 To fix a missing sign-off on your branch: `git rebase --signoff main`, then force-push your branch.
 

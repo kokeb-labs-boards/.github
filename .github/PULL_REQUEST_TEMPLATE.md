@@ -14,7 +14,7 @@
 
 ## Checklist
 
-- [ ] Every commit is signed off (`git commit -s`)
+- [ ] Every commit is signed off (`git commit -s`), unless I am a member of the organization
 - [ ] The title is an imperative commit subject (it becomes the squash commit)
 - [ ] One logical change; no unrelated edits
 - [ ] README, `docs/` and `CHANGELOG.md` updated for anything a user would notice
